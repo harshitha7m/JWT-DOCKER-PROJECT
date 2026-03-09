@@ -12,7 +12,7 @@ router.post("/register",async(req,res)=>{
         email,password:hashedPassword
     });
     await user.save();
-    res.json({meassage:"User Registered"})
+    res.json({message:"User Registered"})
 });
 router.post("/login",async(req,res)=>{
     const{email,password}=req.body;
